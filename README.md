@@ -29,6 +29,6 @@ I am particularly interested in research on language models, knowledge graphs, a
 | Year & Grade       | Title and Brief Description                                | Photo or Document |
 |--------------------|------------------------------------------------------------|-------------------|
 | 2024 (Senior Year) | Regional Capstone Design Competition – **Silver Prize** 🎉🎉 | [Repository](https://github.com/111jjj111/runnershigh_web) |
-| 2024 (Senior Year) | University Capstone Design Competition – **Grand Prize** 🎉🎉 | [Repository](https://github.com/111jjj111/runnershigh_web) |
-| 2024 (Senior Year) | K-Hackathon – **Excellence Award** 🎉🎉                     | [Article](https://m.dnews.co.kr/m_home/view.jsp?idxno=202410291045543000745) |
+| 2024 (Senior Year) | University Capstone Design Competition – **Excellence Award** 🎉🎉 | [Repository](https://github.com/111jjj111/runnershigh_web) |
+| 2024 (Senior Year) | K-Hackathon – **Silver Prize** 🎉🎉                     | [Article](https://m.dnews.co.kr/m_home/view.jsp?idxno=202410291045543000745) |
 | 2024 (Senior Year) | Integrated Performance & Achievement Contest – **Grand Prize** 🎉🎉 | [Article](https://www.dnews.co.kr/uhtml/view.jsp?idxno=202411181303235710853) |
