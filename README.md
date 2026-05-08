@@ -1,7 +1,6 @@
 ## Cheonghae Kim (김청해)
 
 Hello! 👋 My name is Cheonghae Kim.
-I majored in Applied Software Engineering at Dong-Eui University.
 I am particularly interested in research on language models, knowledge graphs, and natural language processing.
 
 ## Find Me Online
@@ -16,11 +15,6 @@ I am particularly interested in research on language models, knowledge graphs, a
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white&style=for-the-badge)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black&style=for-the-badge)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge)
-
-## Activity & Languages
-
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=111jjj111)](https://github.com/anuraghazra/github-readme-stats)
-<img src="http://mazassumnida.wtf/api/generate_badge?boj=rlacjdgo23">  
 
 
 ## 🛒 Activities & Participation History 
